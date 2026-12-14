@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Efosa Godswisdom</title>
+  </head>
+  <body>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Student details</legend>
+        <label for="fullname">Full Name:</label>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="John Doe"
+          required
+        /><br /><br />
+        <label for="email">Email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="johndoe@gmail.com"
+          required
+        /><br /><br />
+        <label for="DOB">Date of Birth:</label>
+        <input type="date" id="DOB" name="DOB" /><br /><br />
+        <label for="Gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male" />
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" />
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other" />
+        <label for="other">Other</label><br /><br />
+        <label for="Course">Course</label>
+        <select id="Course" name="Course">
+          <option value="">--select an option--</option>
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="javascript">JAVASCRIPT</option></select
+        ><br /><br />
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" /><br /><br />
+        <label for="interest">Your interest:</label><br />
+        <input type="checkbox" id="Coding" name="Coding" />
+        <label for="coding">Coding</label><br />
+        <input type="checkbox" id="Reading" name="Reading" />
+        <label for="Reading">Reading</label><br />
+        <input type="checkbox" id="Sports" name="Sports" />
+        <label for="Sports">Sports</label><br />
+      </fieldset>
+      <br /><br />
+      <label for="message">Any massage for Us:</label>
+      <textarea
+        name="message"
+        id="message"
+        placeholder="type your message here...."
+      ></textarea
+      ><br /><br />
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>
