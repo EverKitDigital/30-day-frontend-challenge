@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(3, 82, 111);
+  color: white;
+  margin: 0;
+}
+header {
+  margin-left: 0;
+  margin-right: 0;
+  width: 100%;
+  text-align: center;
+  background-color: rgb(61, 188, 234);
+  padding: 20px;
+  color: rgb(6, 80, 107);
+}
+.margin {
+  margin: 5px 0;
+}
+.nav {
+  list-style: none;
+  display: inline-block;
+  margin: 0 10px;
+}
+a {
+  text-decoration: none;
+  color: rgb(0, 76, 255);
+}
+.border {
+  border: 5px solid rgb(6, 80, 107);
+}
+a {
+  color: rgb(0, 76, 255);
+}
+#middle {
+  margin: 10px 0;
+  text-align: center;
+  width: 100%;
+  background-color: rgb(56, 159, 244);
+  padding: 20px;
+  color: rgb(6, 80, 107);
+  border-radius: 20px;
+}
+.middle {
+  margin: 10px 0;
+  width: 100%;
+  background-color: rgb(56, 159, 244);
+  padding: 20px;
+  color: rgb(6, 80, 107);
+  border-radius: 20px;
+}
+footer {
+  width: 100%;
+  background-color: rgb(61, 188, 234);
+  padding: 20px;
+  color: rgb(6, 80, 107);
+}
+button {
+  background-color: rgb(6, 80, 107);
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: bolder;
+}
+#top {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+}
+table {
+  border: 2px solid rgb(6, 80, 107);
+}
+caption {
+  font-weight: bolder;
+  font-size: larger;
+}
+input {
+  padding: 10px;
+  border-radius: 15px;
+}
+select {
+  padding: 10px;
+  border-radius: 15px;
+}
+textarea {
+  padding: 10px;
+  border-radius: 15px;
+}
