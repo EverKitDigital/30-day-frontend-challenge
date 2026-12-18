@@ -1,0 +1,107 @@
+body {
+  font-family: "Bebas Neue", sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  margin: 0;
+  line-height: 1.6;
+  letter-spacing: 1px;
+}
+#header {
+  margin-left: 0;
+  margin-right: 0;
+  text-align: center;
+  background-color: #202a44;
+  padding: 20px;
+}
+h1,
+h2,
+h3 {
+  color: #000000;
+}
+#main-title {
+  margin-top: 0px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+  color: #c9a962;
+}
+#logo {
+  margin-bottom: 0px;
+}
+.nav {
+  list-style: none;
+  display: inline-block;
+  margin: 0 10px;
+}
+.link {
+  color: #c9a962;
+}
+a {
+  text-decoration: none;
+  color: #202a44;
+}
+.border {
+  border: 5px solid rgb(32, 42, 68);
+}
+#hero {
+  margin: 10px 0;
+  text-align: center;
+  padding: 20px;
+  background-image: url("https://plus.unsplash.com/premium_photo-1671829480432-9b0f10d869ef?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+  background-size: cover;
+  background-position: center;
+}
+.card {
+  margin: 10px 0;
+  background-color: rgb(168, 191, 163);
+  padding: 20px;
+}
+footer {
+  background-color: #c9a962;
+  padding: 20px;
+}
+button {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 7px;
+  font-weight: bolder;
+  color: #0b2a6b;
+  border: 2px solid #202a44;
+  font-family: inherit;
+  width: 100px;
+  font-size: 1rem;
+}
+#top {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  text-transform: uppercase;
+  font-family: inherit;
+}
+table {
+  border: 2px solid rgb(0, 0, 0);
+}
+caption {
+  font-weight: bolder;
+  font-size: larger;
+  margin-bottom: 10px;
+}
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #202a44;
+  font-family: inherit;
+}
+select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #202a44;
+  width: 200px;
+  font-family: inherit;
+}
+textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #202a44;
+  font-family: inherit;
+}

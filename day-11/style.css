@@ -1,0 +1,23 @@
+body {
+  font-family: "Courier New", Courier, monospace;
+  color: green;
+  border: 5px solid black;
+}
+#title {
+  color: yellow;
+}
+h1 {
+  color: red;
+  color: pink;
+  color: blue;
+}
+.heading {
+  color: gold;
+  color: purple;
+}
+/* 
+Inline, 1,0,0,0 
+ID, 1,0,0,0
+class, 1,0,0,0
+element, 1,0,0,0
+*/
