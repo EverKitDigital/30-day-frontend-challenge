@@ -6,12 +6,18 @@ body {
   line-height: 1.6;
   letter-spacing: 1px;
 }
+* {
+  box-sizing: border-box;
+}
 #header {
   margin-left: 0;
   margin-right: 0;
   text-align: center;
   background-color: #202a44;
   padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
 h1,
 h2,
