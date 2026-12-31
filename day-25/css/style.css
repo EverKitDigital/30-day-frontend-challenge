@@ -1,0 +1,12 @@
+body {
+  text-align: center;
+}
+#number {
+  font-size: 3em;
+}
+.success {
+  color: green;
+}
+.error {
+  color: red;
+}

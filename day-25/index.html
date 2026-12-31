@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Efosa Godswisdom</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div>
+      <h1 id="heading">30 Days Coding Challenge</h1>
+      <div id="number">0</div>
+      <button id="add">Add</button>
+      <button id="subtract">Subtract</button>
+      <button id="reset">Reset</button>
+    </div>
+    <hr />
+    <div>
+      <input type="text" id="input" /><br /><br />
+      <div id="preview">Enter your name</div>
+    </div>
+    <hr />
+    <form action="/submit" method="get" id="form">
+      <input
+        type="text"
+        name="name"
+        id="name"
+        placeholder="Enter your name"
+      /><br /><br />
+      <input
+        type="text"
+        name="email"
+        id="email"
+        placeholder="Enter your email"
+      /><br /><br />
+      <button type="submit" id="submit">Submit</button>
+      <button type="reset" id="clear">Reset</button>
+      <p id="message"></p>
+    </form>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
