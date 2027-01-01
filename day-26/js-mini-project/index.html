@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header id="header">
+      <h1>Simple Quiz Game</h1>
+    </header>
+    <main>
+      <section id="quiz-container">
+        <h2 id="ques-no">Let's test your knowledge!</h2>
+        <p id="question">Click Start to begin the quiz.</p>
+        <input
+          type="text"
+          id="answer"
+          placeholder="Type your answer here"
+          class="hidden"
+        />
+        <a href="index.html"
+          ><button id="restart" class="hidden">Restart Quiz</button></a
+        >
+        <button id="start">Start Quiz</button>
+        <button id="next" class="hidden">Next Question</button>
+        <button id="submit" class="hidden">Submit</button>
+        <p id="score" class="hidden">Your Score: 0 / 100</p>
+        <p id="message"></p>
+      </section>
+    </main>
+    <footer id="footer">
+      <p>
+        &copy; 2026 Quiz App Produced by Efosa Godswisdom. All rights reserved.
+      </p>
+    </footer>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
